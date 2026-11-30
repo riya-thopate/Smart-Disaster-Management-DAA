@@ -11,3 +11,91 @@ L9,North Shelter,SHELTER,10,30
 L10,Industrial Area,AREA,30,10
 L11,School Ground,SHELTER,30,20
 L12,Market Area,AREA,20,30
+L13,Railway Station,AREA,40,30
+L14,Bus Depot,AREA,40,10
+L15,Community Health Center,HOSPITAL,30,30
+L16,Riverside Area,AREA,0,30
+L17,Fire Station,EMERGENCY_CENTER,30,0
+L18,Riverside Shelter,SHELTER,0,40
+L19,Simulated Location 19,JUNCTION,33,9
+L20,Simulated Location 20,AREA,40,20
+L21,Simulated Location 21,HOSPITAL,47,31
+L22,Simulated Location 22,SHELTER,54,42
+L23,Simulated Location 23,EMERGENCY_CENTER,61,53
+L24,Simulated Location 24,JUNCTION,68,64
+L25,Simulated Location 25,AREA,75,75
+L26,Simulated Location 26,HOSPITAL,82,86
+L27,Simulated Location 27,SHELTER,89,97
+L28,Simulated Location 28,EMERGENCY_CENTER,96,8
+L29,Simulated Location 29,JUNCTION,3,19
+L30,Simulated Location 30,AREA,10,30
+L31,Simulated Location 31,HOSPITAL,17,41
+L32,Simulated Location 32,SHELTER,24,52
+L33,Simulated Location 33,EMERGENCY_CENTER,31,63
+L34,Simulated Location 34,JUNCTION,38,74
+L35,Simulated Location 35,AREA,45,85
+L36,Simulated Location 36,HOSPITAL,52,96
+L37,Simulated Location 37,SHELTER,59,7
+L38,Simulated Location 38,EMERGENCY_CENTER,66,18
+L39,Simulated Location 39,JUNCTION,73,29
+L40,Simulated Location 40,AREA,80,40
+L41,Simulated Location 41,HOSPITAL,87,51
+L42,Simulated Location 42,SHELTER,94,62
+L43,Simulated Location 43,EMERGENCY_CENTER,1,73
+L44,Simulated Location 44,JUNCTION,8,84
+L45,Simulated Location 45,AREA,15,95
+L46,Simulated Location 46,HOSPITAL,22,6
+L47,Simulated Location 47,SHELTER,29,17
+L48,Simulated Location 48,EMERGENCY_CENTER,36,28
+L49,Simulated Location 49,JUNCTION,43,39
+L50,Simulated Location 50,AREA,50,50
+L51,Simulated Location 51,HOSPITAL,57,61
+L52,Simulated Location 52,SHELTER,64,72
+L53,Simulated Location 53,EMERGENCY_CENTER,71,83
+L54,Simulated Location 54,JUNCTION,78,94
+L55,Simulated Location 55,AREA,85,5
+L56,Simulated Location 56,HOSPITAL,92,16
+L57,Simulated Location 57,SHELTER,99,27
+L58,Simulated Location 58,EMERGENCY_CENTER,6,38
+L59,Simulated Location 59,JUNCTION,13,49
+L60,Simulated Location 60,AREA,20,60
+L61,Simulated Location 61,HOSPITAL,27,71
+L62,Simulated Location 62,SHELTER,34,82
+L63,Simulated Location 63,EMERGENCY_CENTER,41,93
+L64,Simulated Location 64,JUNCTION,48,4
+L65,Simulated Location 65,AREA,55,15
+L66,Simulated Location 66,HOSPITAL,62,26
+L67,Simulated Location 67,SHELTER,69,37
+L68,Simulated Location 68,EMERGENCY_CENTER,76,48
+L69,Simulated Location 69,JUNCTION,83,59
+L70,Simulated Location 70,AREA,90,70
+L71,Simulated Location 71,HOSPITAL,97,81
+L72,Simulated Location 72,SHELTER,4,92
+L73,Simulated Location 73,EMERGENCY_CENTER,11,3
+L74,Simulated Location 74,JUNCTION,18,14
+L75,Simulated Location 75,AREA,25,25
+L76,Simulated Location 76,HOSPITAL,32,36
+L77,Simulated Location 77,SHELTER,39,47
+L78,Simulated Location 78,EMERGENCY_CENTER,46,58
+L79,Simulated Location 79,JUNCTION,53,69
+L80,Simulated Location 80,AREA,60,80
+L81,Simulated Location 81,HOSPITAL,67,91
+L82,Simulated Location 82,SHELTER,74,2
+L83,Simulated Location 83,EMERGENCY_CENTER,81,13
+L84,Simulated Location 84,JUNCTION,88,24
+L85,Simulated Location 85,AREA,95,35
+L86,Simulated Location 86,HOSPITAL,2,46
+L87,Simulated Location 87,SHELTER,9,57
+L88,Simulated Location 88,EMERGENCY_CENTER,16,68
+L89,Simulated Location 89,JUNCTION,23,79
+L90,Simulated Location 90,AREA,30,90
+L91,Simulated Location 91,HOSPITAL,37,1
+L92,Simulated Location 92,SHELTER,44,12
+L93,Simulated Location 93,EMERGENCY_CENTER,51,23
+L94,Simulated Location 94,JUNCTION,58,34
+L95,Simulated Location 95,AREA,65,45
+L96,Simulated Location 96,HOSPITAL,72,56
+L97,Simulated Location 97,SHELTER,79,67
+L98,Simulated Location 98,EMERGENCY_CENTER,86,78
+L99,Simulated Location 99,JUNCTION,93,89
+L100,Simulated Location 100,AREA,0,0
